@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.card h1{
+    color: orange;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.btn{
+    display: block;
+    margin: 20px auto;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+    padding: 20px 30px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+
+.btn2{
+    background-color: rgb(43, 226, 134);
+    border: none;
+    width: 220px;
+    height: 50px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .btn {
+  background: #ff9800;
+}
+
+body.dark .btn2 {
+  background: #00c853;
+  color: white;
+}
+
+
+#toggleBtn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.fa-brands{
+  margin-right: 5px;
+}
+
+.fa-solid{
+  margin-right: 5px;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+}
+
+
+main {
+  padding: 20px;
+}
+
+.top-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.top-section h1 {
+  font-size: 2.5em;
+  color: #4CAF50;
+  margin-bottom: 10px;
+}
+
+.top-section p {
+  font-size: 1.2em;
+  color: #555;
+}
+
+.top-section a {
+  margin-top: -23px;
+  color: #7a7979;
+}
+
+
+.fruits-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.fruit-card {
+  background-color: rgb(80, 184, 106);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.3s;
+}
+
+.fruit-card:hover {
+  transform: translateY(-5px);
+}
+
+.fruit-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.fruit-card h3,
+.fruit-card p {
+  color: #555;
+}
+
+
+.footer {
+  background-color: #111;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.footer p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.map iframe {
+  border-radius: 10px;
+  
+}
+
+
+
+
+
+@media (max-width: 768px){
+  .fruit-card{
+    width: 45%;
+  }
+}
+
+
+@media (max-width: 480px){
+  .fruit-card{
+    width: 90%;
+  }
+
+  .btn2{
+    width: 90%;
+  }
+
+  section{
+    flex-direction: column;
+    align-items: center;
+  }
+}
